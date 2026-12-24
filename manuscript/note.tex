@@ -1,0 +1,311 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={When boundary counts force collinearity in lattice triangles: The triangle questions of Sakunkoo, Sakunkoo and Paquin},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Interior lattice points in triangles; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{When boundary counts force collinearity in lattice triangles\\[3pt]
+\large The triangle questions of Sakunkoo, Sakunkoo and Paquin}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Using a strip of lattice width two, we answer the three triangle questions of
+Sakunkoo, Sakunkoo and Paquin (\S6, p.~10 of arXiv:2608.00889v1)
+by classifying the $B_n$-collinear integers for all $n\ge6$.
+Exactly $1$ and $2$ are $B_6$-collinear. For even $n\ge14$ the answers
+are $n/2-3$, $n/2-2$ and $n/2-1$, and for odd $n\ge11$ there are none.
+Among triangles with $n\ge6$ boundary points and $k$ interior points,
+only $(n,k)=(8,3),(12,3),(12,4)$ admit both collinear and noncollinear
+interiors. Each type is unique up to affine lattice equivalence.
+For convex polygons with $k\ge3$ and $n\ge k+9$, Huber's two exceptions
+settle the collinearity question, and we identify the possible interior hulls.
+\end{abstract}
+
+\section{The classification}
+
+For a nondegenerate triangle $T$ with vertices in $\mathbb Z^2$, write
+$B(T)$ and $I(T)$ for the numbers of boundary and interior lattice points.
+Following \cite[\S1, p.~2]{ssp}, a positive integer $k$ is \emph{$B_n$-collinear}
+if some $T$ has $(B(T),I(T))=(n,k)$ and every such $T$ has collinear
+interior lattice points. The existence clause matters already at $n=6$,
+where $k=3$ cannot occur. Sakunkoo, Sakunkoo and Paquin ask
+\cite[\S6, p.~10]{ssp}, ``The next case is $B(T)=6$: which integers,
+if any, are $B_6$-collinear?'' The answer is $1$ and $2$.
+
+Li and Paquin obtained $1,2,4,7$ for $n=3$ \cite[Theorem~4.3, p.~8]{lp}.
+Sakunkoo, Sakunkoo and Paquin classify $n=4,5$ by counting admissible
+vertices and constructing triangles with points off a chosen line
+\cite[Theorems 1 and 2, pp.~2, 7--9]{ssp}. For their general question
+\cite[\S6, p.~10]{ssp}, we start with a triangle whose interior points
+are collinear and determine when a second triangle with the same counts
+can break collinearity. This gives three answers for every even $n\ge14$
+and none for odd $n\ge11$.
+
+\begin{theorem}\label{thm:main}
+Let $n\ge6$. For odd $n$ the only pair $(n,k)$ with $k$ $B_n$-collinear
+is $(9,1)$. For even $n$ take the positive members of
+\[
+ \{n/2-3,\ n/2-2,\ n/2-1\}.
+\]
+Delete $3$ for $n=8$ and delete $3,4$ for $n=12$. The remaining integers
+are exactly the $B_n$-collinear integers.
+\end{theorem}
+
+Write $D$ for twice the area. Pick's theorem gives $D=2k+n-2$
+\cite[p.~2]{ssp}. The \emph{content} of an edge is the gcd of its
+coordinate differences in absolute value. The three contents sum to $n$,
+by counting one endpoint on each directed edge \cite[Theorem 5, p.~3]{ssp}.
+An \emph{affine lattice equivalence} is a map $z\mapsto Az+t$ with
+$A$ an integral matrix of determinant $\pm1$ and $t\in\mathbb Z^2$.
+Up to this equivalence, with an edge of content $b$ as base we may write the vertices as
+$(0,0),(b,0),(a,h)$, with $h>0$. Indeed, after translation, the
+primitive direction of the edge extends by B\'ezout's identity to a
+lattice basis. Choose the sign of the second vector toward the apex.
+These coordinates preserve the lattice and collinearity. Thus
+\begin{equation}\label{eq:base}
+ D=bh,\qquad n=b+x+y,\qquad x=\gcd(a,h),\quad y=\gcd(a-b,h).
+\end{equation}
+
+\section{Which triangles can have collinear interiors?}
+
+Morrison and Tewari \cite[Theorem~2.3, pp.~4--5]{mt} recast
+Koelman's classification \cite[Ch.~4]{koelman},
+presented by Castryck \cite[Theorem~10(c), pp.~509--510]{cas},
+in terms of lattice width. Their proof on p.~5 gives the strip criterion
+even for two interior points. Paquin, Sumera and Tran
+\cite[Lemma~7, p.~12]{pst} give the three-row restriction for at
+least three points. We include a direct proof by projection.
+
+\begin{lemma}\label{lem:rows}
+A convex lattice polygon with at least three interior lattice points has
+all of them collinear if and only if, in some affine lattice coordinates,
+it lies in $-1\le y\le1$.
+\end{lemma}
+\begin{proof}
+Place the line of the interior points at $y=0$ by taking its primitive
+direction as the first basis vector and an interior lattice point as origin.
+The extreme interior lattice points on that line span a segment of length
+at least two in these coordinates. If a vertex has height $t\ge2$, the
+segments joining it to the two endpoints meet $y=1$ at points separated by
+at least $2(1-1/t)\ge1$. The entire closed interval between those points
+is interior, since each point on it is a strict convex combination of the
+vertex and an interior point. It contains a lattice point, a contradiction.
+Reflection excludes $t\le-2$. Conversely, every interior lattice point
+in the strip has height zero.
+\end{proof}
+
+In a triangle meeting the lemma's condition, both outer rows contain
+vertices since the middle row meets the interior. If the third vertex
+is in the middle row, the edge contents are bounded by $1,1,2$ from
+the height differences. Thus for $n\ge6$ two vertices lie on one outer
+row. Using their edge as base gives $h=2$ in \eqref{eq:base}.
+
+For any triangle of height two put $c=x+y$. Then $c\in\{2,3,4\}$ and
+$n=b+c$ is even, since $x\equiv a$ and $y\equiv a-b$ modulo two.
+Pick's theorem yields
+the height-two case of Hamm's bounds
+$-3\le k-n/2\le-1$ \cite[Proposition~5.1, p.~13]{hamm}, more precisely
+\begin{equation}\label{eq:c}
+ k=n/2+1-c.
+\end{equation}
+Conversely, for each even $n\ge6$ and each such $c$ giving positive
+$k$, take $b=n-c$, $h=2$ and choose $a=1$ for $c=2$, $a=0$ for
+$c=3,4$. Formula \eqref{eq:base} gives the required counts.
+All interior lattice points have height one.
+
+\section{Testing the other realizations}
+
+Choose an edge of \emph{largest content} as base. Then $b\ge n/3$
+and $x,y\le b$. Height one is impossible for $k>0$.
+
+\paragraph{One or two interior points.}
+For $k\le2$, $h\le3(n+2)/n\le4$. Equality $h=4$ would force $n=6$,
+$b=x=y=2$, impossible since $a$ and $a-2$ cannot both be $2$ modulo $4$.
+At height three, $x,y\in\{1,3\}$ and $2b=x+y+2k-2$.
+If both are one then $b\le2$ and $n\le4$. If exactly one is three,
+$b\in\{2,3\}$, so maximality forces $b=3$. But $3\mid b$ implies that
+$3\mid a$ and $3\mid a-b$ are equivalent. If both are three, $b$ is
+a multiple of three in $\{3,4\}$, giving $(n,k)=(9,1)$, realized by
+$(b,a,h)=(3,0,3)$. Together with height two this settles the small
+counts, since one or two points are always collinear.
+
+\paragraph{At least three interior points.}
+By Lemma~\ref{lem:rows}, it suffices to test the pairs from
+\eqref{eq:c}. Fix the corresponding $c\in\{2,3,4\}$. In a second
+realization the sloping contents may have a different sum $r=x+y$.
+Now $D=2(n-c)<2n$, so $h<6$. For $h\ge3$ we must have
+\begin{equation}\label{eq:h}
+ (h-2)b=2(r-c),\qquad x,y\mid h,\qquad \max(x,y)\le b.
+\end{equation}
+
+\begin{itemize}
+\item For $h=3$, $r=2$ is too small. If $r=4$ then $b=8-2c\ge3$,
+so $b=4$, $c=2$. If $r=6$, $b=12-2c$ must be divisible by three,
+giving $b=6$, $c=3$.
+\item For $h=4$, take $x\ge y$ by interchanging endpoints.
+Then $b=x+y-c\ge x$, so $y\ge c\ge2$.
+If $y=2$, then $c=2$ and $b=x$. As $x\mid a,b,h$, also $x\mid y$,
+so $x=y=b=2$, already excluded. If $y=4$ then $x=4$ and
+$4\mid b=8-c$, forcing $b=c=4$.
+\item For $h=5$, at least one content is five since $r>c$.
+Thus $b\ge5$ and $3b=2(r-c)\le16$. There is no even multiple of
+three between $15$ and $16$.
+\end{itemize}
+
+The surviving triples $(b,a,h)=(4,0,3),(6,0,3),(4,0,4)$ give
+$(n,k)=(8,3),(12,4),(12,3)$ respectively. Each contains $(1,1)$,
+$(2,1)$ and $(1,2)$ strictly inside, since for each point $(u,v)$
+we have $u/b+v/h<1$. These witnesses exclude all three pairs.
+Every other candidate admits only height two in the chosen coordinates,
+which proves Theorem~\ref{thm:main}.
+
+\begin{corollary}\label{cor:classes}
+For $n\ge6$ and $k>0$, suppose at least one triangle with counts
+$(n,k)$ has collinear interior lattice points. Up to affine lattice
+equivalence there is exactly one such collinear example. A noncollinear
+example exists precisely for $(8,3),(12,4),(12,3)$, and in each of
+these cases it too is unique up to equivalence.
+\end{corollary}
+\begin{proof}
+Shearing
+parallel to the base reduces $a$ modulo $h$, and reversing the base
+replaces $a$ by $b-a$. At height two, $c$ fixes $b$ and determines
+the parity of $a$ unless $c=3$. Then $b$ is odd and reversal exchanges
+the parities. The small case $(9,1)$ has $a\equiv0\pmod3$.
+In the three surviving cases of height at least three above,
+one sloping edge has content $h$. Putting that edge first gives
+$h\mid a$, so the three right triangles exhaust the possibilities.
+\end{proof}
+
+\section{Six boundary points}
+
+\begin{corollary}\label{cor:six}
+For $k>0$ a triangle with $(B(T),I(T))=(6,k)$ exists exactly when
+$k$ is even or $k\equiv1\pmod3$. Exactly $1$ and $2$ are $B_6$-collinear.
+In fact every such triangle with $k\ge3$ has noncollinear interior points.
+\end{corollary}
+
+\begin{proof}
+The last two assertions follow from Theorem~\ref{thm:main} and the
+necessity of \eqref{eq:c} for collinear interiors with $k\ge3$.
+The contents partition six as $(4,1,1)$, $(3,2,1)$ or $(2,2,2)$.
+The product of any two contents divides $D$, by factoring them out
+of the determinant of the corresponding edge vectors. Hence four or
+six divides $D=2(k+2)$, giving the stated alternatives.
+
+For even $k$, write $h=(k+2)/2=2^s m$ with $m$ odd and take $b=4$,
+$a=m+2$. Both $m+2$ and $m-2$ are odd and coprime to $m$, so the
+sloping edges have content one. For $k\equiv1\pmod3$ take $b=3$,
+$a=2$, $h=2(k+2)/3$. The sloping contents are two and one.
+In each case \eqref{eq:base} gives $n=6$ and $D=2(k+2)$.
+\end{proof}
+
+\section{Convex polygons}
+
+For the broader question in \cite[\S6, p.~10]{ssp}, let the number of
+vertices vary. The \emph{interior hull} of a polygon is the convex hull
+of its interior lattice points. Huber \cite[\S2, p.~2]{huber} identified the two
+exceptions below using Haase and Schicho's boundary bound. We give
+the argument with the interior hulls made explicit and a variant of
+the constructions in \cite[Figures~4 and~7, p.~5]{hs}.
+
+\begin{corollary}\label{cor:poly}
+For integers $k\ge3$, a convex lattice polygon with $n$ boundary points and
+$k$ collinear interior lattice points exists exactly for
+$3\le n\le2k+6$. In that range, if $n\ge k+9$, every realization
+has collinear interiors except that $(12,3)$ and $(15,6)$ also admit
+a noncollinear realization. In those two cases the only possible
+two-dimensional interior hulls up to lattice equivalence are respectively
+$\Delta$ and $2\Delta$, where $\Delta$ has vertices $(0,0),(1,0),(0,1)$.
+\end{corollary}
+\begin{proof}
+The upper bound is Scott's inequality \cite{scott}, in the form
+given in \cite[\S4.1, p.~17]{hs}.
+For $n=3$ use $(0,-1),(1,1),(k+1,0)$. For $n\ge4$ choose integers
+$0\le u,v\le k+1$ with $u+v=n-4$. Take the convex hull of
+$(0,0),(k+1,0)$ and the two segments $[0,u]\times\{-1\}$ and
+$[0,v]\times\{1\}$. In both constructions the interior lattice points
+are exactly $(1,0),\ldots,(k,0)$. In the triangle the middle section
+starts at $1/2$, and in the second construction it starts at zero.
+Counting the two outer rows and the integral endpoints of the middle
+section gives $n$.
+
+If the interior hull $Q$ is two-dimensional, Haase and Schicho's
+Lemma~11 \cite[p.~14]{hs} gives $n\le B(Q)+9\le k+9$. Equality throughout forces the
+polygon to be equivalent to $d\Delta$ for an integer $d$ and $Q$ to
+have no interior lattice points. Subtracting $(1,1)$ from the points
+with $x,y\ge1$ and $x+y\le d-1$ gives $Q$ up to translation as
+$(d-3)\Delta$. It is two-dimensional and has empty lattice interior
+exactly for $d=4,5$. These triangles give the stated pairs.
+\end{proof}
+This leaves the question of forced hulls below $k+9$ for general convex
+polygons and the corresponding question for nonconvex polygons.
+
+\paragraph{Formal scope.}
+The two main theorems of the
+\href{https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Arith/Lattices/B6CollinearClassification.lean}{linked Lean file}
+(lines 633 and 640) prove the $B_6$ classification and the existence
+criterion for positive $k$ in Corollary~\ref{cor:six}, respectively.
+Theorem~1, Lemma~2, Corollaries~\ref{cor:classes} and~\ref{cor:poly}
+and the assertion about \emph{every} realization for $k\ge3$ in
+Corollary~\ref{cor:six} have written proofs. The accompanying Python
+calculation checks finite ranges of triangle counts and polygon examples.
+
+\small
+\begin{thebibliography}{10}
+\raggedright
+\setlength{\itemsep}{2pt}
+\bibitem{ssp} Jonathan Sakunkoo, Annabella Sakunkoo and Dana Paquin,
+\emph{Collinear Interior Lattice Points in Triangles Satisfying
+$B(T)\in\{4,5\}$}, 2026.
+\href{https://arxiv.org/pdf/2608.00889v1}{arXiv:2608.00889v1}.
+\bibitem{lp} Eddy Li and Dana Paquin, \emph{On lattice triangles satisfying
+$B(T)=3$ with collinear interior lattice points}, 2025.
+\href{https://arxiv.org/pdf/2501.15009v1}{arXiv:2501.15009v1}.
+\bibitem{mt} Ralph Morrison and Ayush Kumar Tewari, \emph{Convex lattice polygons
+with all lattice points visible}, 2020.
+\href{https://arxiv.org/pdf/2005.04180v2}{arXiv:2005.04180v2}.
+\bibitem{koelman} R.~Koelman, Ph.D. thesis, Katholieke Universiteit
+Nijmegen, 1991, Ch.~4, as cited in \cite[p.~510]{cas}.
+\bibitem{cas} Wouter Castryck, \emph{Moving Out the Edges of a Lattice Polygon},
+\href{https://doi.org/10.1007/s00454-011-9376-2}{Discrete Comput. Geom. 47 (2012), 496--518}.
+\bibitem{pst} Dana Paquin, Elli Sumera and Tri Tran, \emph{Convex lattice
+polygons with $k\ge3$ interior points}, 2025.
+\href{https://arxiv.org/pdf/2501.18003v1}{arXiv:2501.18003v1}.
+\bibitem{hamm} Girtrude Hamm, \emph{Classification of lattice triangles
+by their two smallest widths}, 2024.
+\href{https://arxiv.org/pdf/2304.03007v2}{arXiv:2304.03007v2}.
+\bibitem{hs} Christian Haase and Josef Schicho, \emph{Lattice polygons
+and the number $2i+7$},
+\href{https://doi.org/10.1080/00029890.2009.11920922}{Amer. Math. Monthly 116 (2009), 151--165}.
+Page and lemma numbers refer to
+\href{https://arxiv.org/pdf/math/0406224v3}{arXiv:math/0406224v3}.
+\bibitem{scott} P.~R. Scott, \emph{On convex lattice polygons},
+\href{https://doi.org/10.1017/S0004972700022826}{Bull. Austral. Math. Soc. 15 (1976), 395--399}.
+\bibitem{huber} Felix Huber, \emph{Proofs and formulas for the lattice
+polygon triangle}, revised 15 October 2026.
+\href{https://oeis.org/A401110/a401110_2.pdf}{OEIS A401110, supplementary paper}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
