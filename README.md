@@ -5,13 +5,15 @@
 Using a strip of lattice width two, we answer the three triangle questions of Sakunkoo, Sakunkoo and Paquin (§6, p. 10 of arXiv:2608.00889v1) by classifying the B_n-collinear integers for all n≥6. Exactly 1 and 2 are B_6-collinear. For even n≥14 the answers are n/2−3, n/2−2 and n/2−1, and for odd n≥11 there are none. Among triangles with n≥6 boundary points and k interior points, only (n,k)=(8,3),(12,3),(12,4) admit both collinear and noncollinear interiors. Each type is unique up to affine lattice equivalence. For convex polygons with k≥3 and n≥k+9, Huber's two exceptions settle the collinearity question, and we identify the possible interior hulls.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25587899](https://doi.org/10.5281/zenodo.25587899)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25587898](https://doi.org/10.5281/zenodo.25587898)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [sakunkoo-sakunkoo-paquin-2026-b6-collinear](https://mathesis-omega-research.apps.chrono-ai.fun/papers/sakunkoo-sakunkoo-paquin-2026-b6-collinear?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). When boundary counts force collinearity in lattice triangles: The triangle questions of Sakunkoo, Sakunkoo and Paquin. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/sakunkoo-sakunkoo-paquin-2026-b6-collinear?version=1
+Haobo Ma, Wenlin Zhang (2026). When boundary counts force collinearity in lattice triangles: The triangle questions of Sakunkoo, Sakunkoo and Paquin. Mathesis, version 1. https://doi.org/10.5281/zenodo.25587899
 
 ## Statement progress
 
